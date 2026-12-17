@@ -1,0 +1,15 @@
+{
+  "_note": "ILLUSTRATIVE PLACEHOLDER VALUES - NOT REAL DATA. Replace with sourced data.",
+  "name": "Exampleland regional grid (hypothetical)",
+  "peak_demand_mw": 1000,
+  "firm_capacity_mw": 1180,
+  "hourly_profile": [0.62,0.58,0.55,0.54,0.56,0.62,0.72,0.82,0.88,0.90,0.91,0.92,
+                     0.92,0.91,0.90,0.91,0.94,1.00,0.99,0.95,0.88,0.80,0.72,0.66],
+  "mix": {
+    "gas":   {"share": 0.55, "emission_kg_per_mwh": 450},
+    "hydro": {"share": 0.25, "emission_kg_per_mwh": 20},
+    "solar": {"share": 0.15, "emission_kg_per_mwh": 40},
+    "other": {"share": 0.05, "emission_kg_per_mwh": 700}
+  },
+  "marginal_emission_kg_per_mwh": 450
+}

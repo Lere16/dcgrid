@@ -1,0 +1,10 @@
+{
+  "_note": "ILLUSTRATIVE PLACEHOLDER VALUES - NOT REAL DATA. Does not describe any real facility.",
+  "name": "Hypothetical 80 MW facility, mostly behind-the-meter gas",
+  "it_load_mw": 80,
+  "pue": 1.4,
+  "load_factor": 0.8,
+  "wue_l_per_kwh": 1.8,
+  "supply": {"onsite_gas": 0.8, "grid": 0.2},
+  "onsite_gas_emission_kg_per_mwh": 450
+}

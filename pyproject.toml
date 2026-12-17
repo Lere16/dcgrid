@@ -1,0 +1,7 @@
+[project]
+name = "dcgrid"
+version = "0.2.0"
+description = "Open, transparent screening of a data center's impact on a local power grid"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []

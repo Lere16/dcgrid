@@ -51,6 +51,14 @@ No dependencies beyond Python 3.9+. The example files are hypothetical and descr
 - No real-data pipeline yet.
 - On-site combustion: local air pollutants (NOx, PM) and noise are not modelled.
 
+## Roadmap (12-month Fellowship plan)
+
+| Quarter | Goal |
+|---|---|
+| Q1 | Choose a pilot country with public siting debates; real-data ingestion (public grid, capacity, emissions data); validate against published figures; open the method for public critique; agree the pilot with a local partner. |
+| Q2 | Full-year hourly simulation, uncertainty ranges, multi-year load growth; first case study with a community partner. |
+| Q3 | Cost and tariff impact on other consumers; water module including indirect use; simple web interface for non-technical users. |
+| Q4 | Two or three documented case studies, a methodology paper, a policy brief for regulators, and a guide for community groups. |
 
 ## Principles
 
@@ -64,6 +72,10 @@ No dependencies beyond Python 3.9+. The example files are hypothetical and descr
 Issues and critique of the method are welcome, especially from power-system
 engineers, regulators and community groups.
 
+## License
+
+TODO: add a license before publishing (e.g. Apache-2.0 or AGPL-3.0, via GitHub's
+"Add file > Create new file > LICENSE" template picker).
 
 ## AI-assistance disclosure
 

@@ -1,0 +1,8 @@
+{
+  "_note": "ILLUSTRATIVE PLACEHOLDER VALUES - NOT REAL DATA. Replace with sourced data.",
+  "name": "Hypothetical 80 MW IT-load facility",
+  "it_load_mw": 80,
+  "pue": 1.4,
+  "load_factor": 0.8,
+  "wue_l_per_kwh": 1.8
+}
